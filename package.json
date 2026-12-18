@@ -34,7 +34,7 @@
     "astro-heroicons": "2.1.5-1"
   },
   "devDependencies": {
-    "node": "^26.12.1",
+    "node": "^26.15.1",
     "puppeteer": "^25.16.0",
     "vite-plus": "catalog:",
     "wrangler": "^4.156.0"
